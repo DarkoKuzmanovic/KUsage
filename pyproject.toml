@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kusage"
+version = "0.2.0"
+description = "KDE Plasma system tray app for monitoring Claude usage windows"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "quzma"}
+]
+dependencies = [
+    "PyQt6>=6.6",
+]
+
+[project.scripts]
+kusage = "kusage.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
